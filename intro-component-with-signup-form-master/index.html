@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Intro component with sign up form</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+  <main>
+    <div id="textArea">
+      <h1>Learn to code by watching others</h1>
+      <p>
+        See how experienced developers solve problems in real-time. Watching scripted tutorials is great,
+        but understanding how developers think is invaluable.
+      </p>
+    </div>
+    <div id="modalArea">
+      <div id="topBtn">Try it free 7 days then $20/mo. thereafter</div>
+      <div id="modal">
+        <form action="/" id="form">
+
+          <div class="input-control">
+            <label for="firstname"></label>
+            <input type="text" placeholder="First Name" id="firstname" onkeyup="validateFirstname()" ></input>
+            <p id="errormsg-firstname" class="errormsg"></p>
+          </div>
+
+          <div class="input-control">
+            <label for="lastname"></label>
+            <input type="text" placeholder="Last Name" id="lastname" onkeyup ="validateLastname()"></input>
+            <p id="errormsg-lastname" class="errormsg"></p>
+          </div>
+
+          <div class="input-control">
+            <label for="email"></label>
+            <input type="Email" placeholder="Email Address" id="email" onkeyup="validateEmail()"></input>
+            <p id="errormsg-email" class="errormsg"></p>
+          </div>
+
+          <div class="input-control">
+            <label for="password"></label>
+            <input type="Password" placeholder="Password" id="password"  onkeyup="validatePassword()"></input>
+            <p id="errormsg-password" class="errormsg"></p>
+          </div>
+
+          <button type="submit" id="submit" onclick="btnActive()"><p>CLAIM YOUR FREE TRIAL </p></button>
+           <div id="agree">
+          <input type="checkbox" name="agreebtn" id="check" required></input>
+          <label for="agreebtn">By clicking the button, you are agreeing to our Terms and Services</label>
+        </div>
+        <p id="success"></p>
+        </form>
+      </div>
+    
+    </div>
+  </main>
+  <script src="script.js">
+  </script>
+</body>
+</html>
